@@ -1,0 +1,18 @@
+{
+  "name": "ascend-rank-bot",
+  "version": "1.0.0",
+  "description": "Discord RP/Rank Bot mit Streaks, Leaderboard, Voice-XP und Inactivity-Abzug",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "@discordjs/rest": "latest",
+    "discord-api-types": "latest",
+    "discord.js": "latest",
+    "dotenv": "latest",
+    "mongoose": "latest"
+  }
+}
